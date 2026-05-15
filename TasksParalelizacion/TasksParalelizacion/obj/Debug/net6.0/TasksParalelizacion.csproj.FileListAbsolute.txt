@@ -1,0 +1,5 @@
+C:\Users\danie\Desktop\ParalelizacionCSharp\TasksParalelizacion\TasksParalelizacion\obj\Debug\net6.0\TasksParalelizacion.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danie\Desktop\ParalelizacionCSharp\TasksParalelizacion\TasksParalelizacion\obj\Debug\net6.0\TasksParalelizacion.AssemblyInfoInputs.cache
+C:\Users\danie\Desktop\ParalelizacionCSharp\TasksParalelizacion\TasksParalelizacion\obj\Debug\net6.0\TasksParalelizacion.AssemblyInfo.cs
+C:\Users\danie\Desktop\ParalelizacionCSharp\TasksParalelizacion\TasksParalelizacion\obj\Debug\net6.0\TasksParalelizacion.csproj.CoreCompileInputs.cache
+C:\Users\danie\Desktop\ParalelizacionCSharp\TasksParalelizacion\TasksParalelizacion\obj\Debug\net6.0\TasksParalelizacion.sourcelink.json
